@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Culinary Tourism</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #356e5a;
+    color: white;
+}
+
+.top-bar {
+    background-color: #356e5a;
+    padding: 10px 20px;
+    text-align: right;
+}
+
+.top-bar .search-bar {
+    margin-right: 70px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    height: 40px;
+    width: 270px;
+}
+
+.navbar {
+    margin-top: -50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar .logo img {
+    height: 100px; /* Adjust logo size */
+    width: 600px;
+}
+
+.navbar .logo span {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.navbar nav ul {
+    margin-top: 50px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    background-color: #1e3d34;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('asset/images/banner1.avif'); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 400px;
+    color: white;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-content h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #1e3d34;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    color: #356e5a;
+    background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .top-bar .search-bar {
+        width: 180px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+}
+/* Footer */
+footer {
+    background-color: #356e5a;
+    color: white;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.site-map h3,
+.contact-us h3 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.site-map ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-map ul li {
+    margin-bottom: 10px;
+}
+
+.site-map ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.site-map ul li a:hover {
+    color: #aad4c1;
+}
+
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #aad4c1;
+}
+
+.contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-us .form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-us textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-us button {
+    padding: 12px 20px;
+    background-color: #aad4c1;
+    border: none;
+    border-radius: 5px;
+    color: #356e5a;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-us button:hover {
+    background-color: white;
+    color: #356e5a;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    color: #aad4c1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+    color: white;
+}
+
+.tours-section {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    padding: 40px 20px;
+    background-image: url('asset/images/banner2.avif'); /* Add your background image here */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+.tour-card {
+    flex: 1 1 calc(33.33% - 20px); /* Each column occupies 1/3 */
+    background-color: rgba(0, 0, 0, 0.6); /* Add a dark transparent background to make text readable */
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.tour-number {
+    background-color: #356e5a;
+    color: #fff;
+    font-size: 1.5em;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+    line-height: 50px;
+    border-radius: 50%;
+    font-weight: bold;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background-color: #fff;
+    color: #356e5a;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #356e5a;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .tours-section {
+        flex-wrap: wrap;
+    }
+
+    .tour-card {
+        flex: 1 1 100%;
+    }
+}
+
+.Gateway{
+    text-align: center;
+    font-size: 25px;
+    color: #356e5a;
+    margin-top: 20px;
+    height: 100px;
+
+}
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Top bar with search -->
+        <div class="top-bar">
+            <input type="text" class="search-bar" placeholder="Search...">
+        </div>
+        <!-- Navigation bar -->
+        <div class="navbar">
+            <div class="logo">
+                <img src="asset/images/logo-removebg-preview.png" alt="Logo"> <!-- Replace with your logo image -->
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="class.html">Home</a></li>
+                    <li><a href="destination.html">Destinations</a></li>
+                    <li><a href="foodes.html">Food</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="joinnow.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="Gateway">
+        <h1>
+            Gateway to your Indian Experience
+        </h1>
+    </div>
+    <section class="tours-section">
+        <div class="tour-card">
+            <div class="content">
+                <div class="tour-number">1</div>
+                <h3>Free Day Tour Itineraries</h3>
+                <p>
+                    Explore popular Indian cities with our free day tour itineraries, designed to showcase local culture and cuisine. Discover iconic landmarks, hidden gems, and savor authentic culinary delights—from street food to traditional dishes. Perfect for travelers seeking an immersive taste of India’s rich heritage and vibrant flavors. Start your journey today!
+                </p><a href="joinnow.html">
+                <button class="cta-button">More Info</button></a>
+            </div>
+        </div>
+    
+        <div class="tour-card">
+            <div class="content">
+                <div class="tour-number">2</div>
+                <h3>Tailored Multi-day Trips</h3>
+                <p>
+                    Experience India like never before with our curated multi-day trips, exploring different states and regions. Each journey blends cultural immersion with culinary delights, from iconic sights to local specialties. Perfect for travelers seeking a deeper connection with India’s diverse landscapes, traditions, and flavors. Contact us to plan your personalized travel itinerary.
+                </p><a href="contact.html">
+                <button class="cta-button">Contact Us</button></a>
+            </div>
+        </div>
+    
+        <div class="tour-card">
+            <div class="content">
+                <div class="tour-number">3</div>
+                <h3>The Royal Experience</h3>
+                <p>
+                    Live like royalty and feast like a king on our exclusive luxury tours. Discover India’s opulent heritage while indulging in exquisite royal cuisine and staying in majestic palaces. Experience the ultimate blend of comfort, luxury, and rich flavors as you explore India in unparalleled style. Your royal adventure awaits! Contact us to plan your personalized travel itinerary.
+                </p><a href="contact.html">
+                <button class="cta-button">Contact Us</button></a>
+            </div>
+        </div>
+    </section>
+    
+    
+    <footer>
+        <div class="footer-container">
+            <div class="site-map">
+                <h3>Site Map:</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Join Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-us">
+                <h3>Contact Us</h3>
+                <form>
+                    <div class="form-row">
+                        <input type="text" placeholder="First name">
+                        <input type="text" placeholder="Last name">
+                    </div>
+                    <input type="email" placeholder="Email *" required>
+                    <textarea placeholder="Write a message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                <a href="#">Click here to read our privacy policy and how we manage cookies</a>
+            </p>
+        </div>
+    </footer>  
+</body>
+</html>

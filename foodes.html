@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Indian States & Foods</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #356e5a;
+    color: white;
+}
+
+.top-bar {
+    background-color: #356e5a;
+    padding: 10px 20px;
+    text-align: right;
+}
+
+.top-bar .search-bar {
+    margin-right: 70px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    height: 40px;
+    width: 270px;
+}
+
+.navbar {
+    margin-top: -50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar .logo img {
+    height: 100px; /* Adjust logo size */
+    width: 600px;
+}
+
+.navbar .logo span {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.navbar nav ul {
+    margin-top: 50px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 5px 10x;
+    transition: background-color 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    background-color: #1e3d34;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('asset/images/banner1.avif'); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 400px;
+    color: white;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-content h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #1e3d34;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    color: #356e5a;
+    background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .top-bar .search-bar {
+        width: 180px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+}
+/* Footer */
+footer {
+    background-color: #356e5a;
+    color: white;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.site-map h3,
+.contact-us h3 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.site-map ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-map ul li {
+    margin-bottom: 10px;
+}
+
+.site-map ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.site-map ul li a:hover {
+    color: #aad4c1;
+}
+
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #aad4c1;
+}
+
+.contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-us .form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-us textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-us button {
+    padding: 12px 20px;
+    background-color: #aad4c1;
+    border: none;
+    border-radius: 5px;
+    color: #356e5a;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-us button:hover {
+    background-color: white;
+    color: #356e5a;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    color: #aad4c1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+    color: white;
+}
+/* General Styling */
+  body {
+  background-color: #f9f9f9;
+  overflow-x: hidden;
+}
+
+.state-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.state-list {
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007b5e;
+  border: 0;
+  transition: all 0.3s ease;
+}
+
+.state-list:hover {
+  background-color: #005f47;
+  color: #fff;
+}
+
+.image-hover img:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.image-hover img {
+  transition: all 0.3s ease;
+}
+
+.text-primary {
+  color: #007b5e !important;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Add border around the category section */
+#state-foods {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#state-foods h3 {
+  color: #007b5e;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.col-md-4 {
+  width: 300px; /* Fixed width */
+  border: 1px solid #007b5e; /* Added border with primary color */
+  border-radius: 8px; /* Rounded corners */
+  background-color: #ffffff; /* White background for contrast */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  padding: 15px; /* Add spacing inside */
+  margin: 20px auto; /* Center-align with top and bottom spacing */
+}
+
+.col-md-4 ul {
+  padding: 0; /* Remove default padding */
+  margin: 0; /* Remove default margin */
+  list-style-type: none; /* Remove bullet points */
+}
+
+.state-list {
+  padding: 10px 15px; /* Add spacing for better visibility */
+  font-weight: bold; /* Highlight the text */
+  color: #007b5e; /* Text color to match the theme */
+  background-color: #f8f9fa; /* Light gray background for items */
+  border: 1px solid #ddd; /* Border for individual list items */
+  border-radius: 5px; /* Rounded corners for list items */
+  margin-bottom: 10px; /* Spacing between items */
+  transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+.state-list:hover {
+  background-color: #007b5e; /* Highlighted background color */
+  color: #fff; /* White text for contrast */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* Add a subtle shadow on hover */
+}
+/* Food Cards */
+.card {
+  border: 1px solid #007b5e; /* Same border color as the category items */
+  border-radius: 8px; /* Rounded corners */
+  background-color: #ffffff; /* White background for contrast */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  transition: all 0.3s ease;
+  margin-bottom: 20px; /* Bottom margin for spacing between rows */
+}
+
+/* Hover Effect for Card */
+.card:hover {
+  transform: translateY(-5px); /* Slightly lift the card on hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Increase the shadow effect */
+}
+
+/* Card Image */
+.card-img-top {
+  height: 300px; /* Set a fixed height */
+  object-fit: cover; /* Make the image cover the space without distortion */
+}
+
+/* Card Body */
+.card-body {
+  background-color: #f8f9fa; /* Light gray background */
+  padding: 15px;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 1.4rem; /* Slightly larger title */
+  color: #007b5e; /* Same primary color as the category list */
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Card Text (Description) */
+.card-text {
+  font-size: 1.2rem;
+  color: #333; /* Dark gray color for text */
+}
+
+/* Food Card Section */
+#state-foods {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#state-foods h3 {
+  color: #007b5e;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Adjusting column width for 2 cards per row */
+.col-md-6 {
+  width: 48%; /* Set the width to 48% to ensure two cards fit in the row */
+  margin: 10px 1%; /* Spacing between cards */
+  display: inline-block; /* Ensure cards are inline */
+  vertical-align: top; /* Align cards at the top */
+}
+
+@media (max-width: 767px) {
+  /* For smaller screens (mobile), make it 100% width */
+  .col-md-6 {
+    width: 100%;
+  }
+}
+/* Style for Carousel Caption */
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2; /* Ensures the text is on top of the image */
+}
+
+/* Text Style */
+.india-title {
+  font-size: 2.5rem; /* Large font size */
+  font-weight: bold;
+  color: #fff; /* White text for contrast */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Optional shadow for better visibility */
+  margin: 0; /* Removes default margins */
+}
+
+/* For responsive carousel background */
+@media (max-width: 768px) {
+  .india-title {
+    font-size: 1.8rem; /* Smaller font size on mobile */
+  }
+}
+/* Carousel Styling */
+.carousel-item img {
+  object-fit: cover; /* Ensure the images fill the area without distortion */
+  height: 600px; /* Full height */
+  margin-bottom: 50px;
+}
+.col-md-6{
+  font-size: 25px;
+}
+.card img {
+    border-radius: 10px;
+    width: 100%;
+    height: 400px;
+}
+
+</style>
+</head>
+<body>
+    <header>
+        <!-- Top bar with search -->
+        <div class="top-bar">
+            <input type="text" class="search-bar" placeholder="Search...">
+        </div>
+        <!-- Navigation bar -->
+        <div class="navbar">
+            <div class="logo">
+                <img src="asset/images/logo-removebg-preview.png" alt="Logo"> <!-- Replace with your logo image -->
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="class.html">Home</a></li>
+                    <li><a href="destination.html">Destinations</a></li>
+                    <li><a href="foodes.html">Food</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="joinnow.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Carousel with Text Centered in the Middle -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="asset/images/banner2.avif" class="d-block w-100" alt="Image 1">
+        <div class="carousel-caption d-flex justify-content-center align-items-center">
+          <h1 class="india-title">What makes India different than others</h1>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="asset/images/banner1.avif" class="d-block w-100" alt="Image 2">
+        <div class="carousel-caption d-flex justify-content-center align-items-center">
+          <h1 class="india-title">What makes India different than others</h1>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="asset/images/banner3.avif" class="d-block w-100" alt="Image 3">
+        <div class="carousel-caption d-flex justify-content-center align-items-center">
+          <h1 class="india-title">What makes India different than others</h1>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  
+    <h1 class="text-center mb-4 text-primary">Top Foods from Indian States</h1>
+    <div class="row">
+        <h2 style="color: #005f47; margin-left: 150px;">States</h2>
+      <!-- State List -->
+      <div class="col-md-4">
+        <ul class="list-group">
+          <li class="list-group-item state-list" onclick="showStateFoods('maharashtra')">Maharashtra</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('punjab')">Punjab</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('kerala')">Kerala</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('tamilnadu')">Tamil Nadu</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('gujarat')">Gujarat</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('rajasthan')">Rajasthan</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('westbengal')">West Bengal</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('uttarpradesh')">Uttar Pradesh</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('karnataka')">Karnataka</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('telangana')">Telangana</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('bihar')">Bihar</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('assam')">Assam</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('goa')">Goa</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('kashmir')">Jammu & Kashmir</li>
+          <li class="list-group-item state-list" onclick="showStateFoods('odisha')">Odisha</li>
+        </ul>
+      </div>
+
+      <!-- Foods Section -->
+      <div class="col-md-8">
+        <div id="state-foods" class="row">
+          <!-- Default Content -->
+          <div class="col-12">
+            <h3 class="text-center">Select a State to Explore Top Foods</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <script>
+    // Data for each state and their top foods
+    const stateFoods = {
+  maharashtra: [
+    { title: "Pav Bhaji", description: "Spicy mashed vegetables served with buttered pav.", img: "asset/images/pavbhaji.jpg" },
+    { title: "Vada Pav", description: "Famous street food with a spiced potato fritter in a bun.", img: "asset/images/wadapav.webp" },
+    { title: "Misal Pav", description: "Spicy sprout curry topped with farsan and served with pav.", img: "asset/images/missal.jpg" },
+    { title: "Puran Poli", description: "Sweet flatbread stuffed with jaggery and lentils.", img: "asset/images/puranpoli.jpeg" },
+    { title: "Shrikhand", description: "Sweet yogurt dessert with saffron and cardamom.", img: "asset/images/shrikhand.jpg" },
+    { title: "Thalipeeth", description: "Traditional spiced multigrain flatbread.", img: "asset/images/thali.jpg" }
+  ],
+  punjab: [
+    { title: "Butter Chicken", description: "Creamy tomato-based chicken curry.", img: "asset/images/butterchicken.jpeg" },
+    { title: "Sarson da Saag", description: "Mustard greens curry served with Makki di Roti.", img: "asset/images/makka sarso.jpg" },
+    { title: "Paneer Tikka", description: "Marinated and grilled cottage cheese cubes.", img: "asset/images/pannertikka.jpg" },
+    { title: "Lassi", description: "Thick yogurt drink often flavored with mango or rose.", img: "asset/images/kulcha.JPG" },
+    { title: "Amritsari Kulcha", description: "Stuffed bread baked in a tandoor.", img: "asset/images/lassi.jpeg" },
+    { title: "Chole Bhature", description: "Spicy chickpea curry served with fluffy fried bread.", img: "asset/images/CholeBhature.jpg" }
+  ],
+  kerala: [
+    { title: "Kerala Fish Curry", description: "Tangy and spicy fish curry with tamarind.", img: "asset/images/kerlafish.jpg" },
+    { title: "Appam", description: "Soft rice pancakes served with stew.", img: "asset/images/appam.avif" },
+    { title: "Puttu", description: "Steamed rice cake served with kadala curry.", img: "asset/images/Puttu.avif" },
+    { title: "Sadya", description: "Traditional vegetarian feast served on a banana leaf.", img: "asset/images/Sadya.jpg" },
+    { title: "Beef Fry", description: "Spicy stir-fried beef with coconut slivers.", img: "asset/images/beedfry.jpeg" },
+    { title: "Parippu Payasam", description: "Sweet lentil dessert made with coconut milk.", img: "asset/images/Parippu.jpeg" }
+  ],
+  tamilnadu: [
+    { title: "Dosa", description: "Crispy rice crepe served with chutney and sambar.", img: "asset/images/dosa.webp" },
+    { title: "Chettinad Chicken", description: "Spicy chicken curry with Chettinad spices.", img: "asset/images/Chettinad.jpg" },
+    { title: "Pongal", description: "Comforting rice dish made with ghee and pepper.", img: "asset/images/Pongal.jpeg" },
+    { title: "Idli", description: "Steamed rice cakes, perfect for breakfast.", img: "asset/images/idli.jpeg" },
+    { title: "Filter Coffee", description: "Strong, aromatic coffee served with milk.", img: "asset/images/coffie.jpg" },
+    { title: "Kuzhambu", description: "Tangy tamarind-based curry.", img: "asset/images/Kuzhambu.jpg" }
+  ],
+  gujarat: [
+    { title: "Dhokla", description: "Steamed fermented rice and chickpea cake.", img: "asset/images/Dhokla.jpeg" },
+    { title: "Undhiyu", description: "Mixed vegetable curry cooked in an earthen pot.", img: "asset/images/Undhiyu.jpeg" },
+    { title: "Khandvi", description: "Rolled gram flour snack with tempered spices.", img: "asset/images/Khandvi.jpeg" },
+    { title: "Fafda", description: "Crispy chickpea flour snack served with chutney.", img: "asset/images/Fafda.avif" },
+    { title: "Thepla", description: "Spiced flatbread made with fenugreek leaves.", img: "asset/images/Thepla.webp" },
+    { title: "Shrikhand", description: "Sweetened yogurt dessert flavored with saffron.", img: "asset/images/Shrikhand.jpeg" }
+  ],
+  rajasthan: [
+    { title: "Dal Baati Churma", description: "A trio of baked wheat balls, lentils, and sweet crumbled churma.", img: "asset/images/dalbati.jpg" },
+    { title: "Gatte ki Sabzi", description: "Gram flour dumplings in spicy yogurt curry.", img: "asset/images/Gatte.jpg" },
+    { title: "Ker Sangri", description: "Tangy desert beans and berries curry.", img: "asset/images/Ker.jpg" },
+    { title: "Laal Maas", description: "Fiery red mutton curry made with mathania chilies.", img: "asset/images/mass.webp" },
+    { title: "Mirchi Vada", description: "Spicy green chilies stuffed and deep-fried.", img: "asset/images/Mirchi.webp" },
+    { title: "Ghevar", description: "Sweet disc-shaped dessert soaked in sugar syrup.", img: "asset/images/Gatte.jpg" }
+  ],
+  westbengal: [
+    { title: "Macher Jhol", description: "Fish curry with aromatic spices and mustard oil.", img: "asset/images/jhol.jpg" },
+    { title: "Shorshe Ilish", description: "Hilsa fish cooked in mustard paste.", img: "asset/images/Shorshe.jpeg" },
+    { title: "Rasgulla", description: "Soft, syrupy ball-shaped sweets made from cottage cheese.", img: "asset/images/Rasgulla.jpeg" },
+    { title: "Luchi", description: "Deep-fried flatbread served with curry or vegetables.", img: "asset/images/Luchi.jpg" },
+    { title: "Mishti Doi", description: "Sweetened yogurt, a traditional Bengali dessert.", img: "asset/images/Mishti.jpeg" }
+  ],
+  uttarpradesh: [
+    { title: "Tunday Kebab", description: "Flavorful minced meat kebabs.", img: "asset/images/Tunday.webp" },
+    { title: "Lucknawi Biryani", description: "Fragrant biryani with tender meat, slow-cooked in spices.", img: "asset/images/Lucknawi.jpeg" },
+    { title: "Chole Bhature", description: "Fried bread served with spicy chickpeas curry.", img: "asset/images/Chole.jpeg" },
+    { title: "Petha", description: "Translucent, sugary pumpkin candy.", img: "asset/images/Petha.jpeg" },
+    { title: "Aloo Tikki", description: "Potato patties served with chutneys.", img: "asset/images/Aloo.jpeg" }
+  ],
+  karnataka: [
+    { title: "Bisi Bele Bath", description: "Spicy rice, lentil, and vegetable dish.", img: "asset/images/Bisi.jpeg" },
+    { title: "Mysore Pak", description: "Rich, sweet treat made of ghee, sugar, and gram flour.", img: "asset/images/Mysore.jpeg" },
+    { title: "Ragi Mudde", description: "Finger millet dumplings, served with curry.", img: "asset/images/Ragi.jpeg" },
+    { title: "Venn Pongal", description: "A savory rice dish made with rice and lentils.", img: "asset/images/Venn.jpeg" },
+    { title: "Uttapam", description: "Thick, savory pancake with toppings like onions and tomatoes.", img: "asset/images/Uttapam.jpeg" }
+  ],
+  telangana: [
+    { title: "Hyderabadi Biryani", description: "Spiced rice and tender meat cooked together in layers.", img: "asset/images/Hyderabadi Biryani.jpg" },
+    { title: "Mirchi Ka Salan", description: "Spicy green chili curry with peanuts and sesame seeds.", img: "asset/images/Mirchi.webp" },
+    { title: "Pesarattu", description: "Green gram pancake served with chutney.", img: "asset/images/Pesarattu.jpeg" },
+    { title: "Jowar Roti", description: "Sorghum flatbread, served with spicy curries.", img: "asset/images/Jowar.jpeg" },
+    { title: "Double Ka Meetha", description: "Bread pudding soaked in milk, sugar, and dry fruits.", img: "asset/images/Meetha.jpeg" }
+  ],
+  bihar: [
+    { title: "Litti Chokha", description: "Roasted wheat balls served with mashed vegetables.", img: "asset/images/Litti.jpg" },
+    { title: "Sattu Paratha", description: "Flatbread stuffed with roasted gram flour mixture.", img: "asset/images/Sattu.jpeg" },
+    { title: "Chana Ghugni", description: "Spicy chickpea curry, popular as a street food snack.", img: "asset/images/Chana.jpeg" },
+    { title: "Thekua", description: "Sweet, crunchy cookie made with wheat flour and jaggery.", img: "asset/images/Thekua.jpeg" },
+    { title: "Kesar Peda", description: "Sweet, dense dessert made from milk and saffron.", img: "asset/images/Kesar.jpeg" }
+  ],
+  assam: [
+    { title: "Assam Laksa", description: "Spicy noodle soup with fish and tamarind.", img: "asset/images/Assam.jpeg" },
+    { title: "Khaar", description: "Dish made from raw papaya, pulses, and mustard oil.", img: "asset/images/Khaar.jpeg" },
+    { title: "Masor Tenga", description: "Tangy fish curry with tomatoes and lemon.", img: "asset/images/Masor.jpeg" },
+    { title: "Pitha", description: "Rice cake stuffed with jaggery or sesame.", img: "asset/images/Pitha.jpeg" },
+    { title: "Momos", description: "Steamed dumplings, stuffed with meat or vegetables.", img: "asset/images/Momos.jpeg" }
+  ],
+  goa: [
+    { title: "Fish Curry Rice", description: "Fish curry served with rice, a staple Goan meal.", img: "asset/images/Fish.jpeg" },
+    { title: "Prawn Balchão", description: "Spicy, tangy prawn pickle with a rich sauce.", img: "asset/images/Prawn.jpeg" },
+    { title: "Bebinca", description: "Traditional Goan layered dessert made from coconut milk and eggs.", img: "asset/images/Bebinca.jpeg" },
+    { title: "Feni", description: "Distilled alcohol made from cashew apples or coconut sap.", img: "asset/images/Feni.jpeg" },
+    { title: "Xacuti", description: "Rich and aromatic chicken curry with coconut and spices.", img: "asset/images/Xacuti.jpeg" }
+  ],
+  kashmir: [
+    { title: "Rogan Josh", description: "Tender lamb curry cooked with aromatic spices.", img: "asset/images/Rogan.jpeg" },
+    { title: "Gushtaba", description: "Meatball curry made with minced lamb.", img: "asset/images/Gushtaba.jpeg" },
+    { title: "Kahwa", description: "Traditional saffron tea with nuts and spices.", img: "asset/images/Kahwa.jpeg" },
+    { title: "Yakhni", description: "Yogurt-based lamb curry with mild spices.", img: "asset/images/Yakhni.jpeg" },
+    { title: "Modur Pulao", description: "Sweet, fragrant rice dish with dry fruits.", img: "asset/images/Modur.jpeg" }
+  ],
+  odisha: [
+    { title: "Dalma", description: "Lentil curry with vegetables and mild spices.", img: "asset/images/Dalma.jpeg" },
+    { title: "Machha Besara", description: "Fish cooked in a mustard and poppy seed gravy.", img: "asset/images/Machha.jpeg" },
+    { title: "Chhena Poda", description: "Baked cottage cheese dessert with sugar and cardamom.", img: "asset/images/Chhena.jpeg" },
+    { title: "Pakhala Bhata", description: "Fermented rice served with curd, salad, and chutney.", img: "asset/images/Pakhala.jpeg" },
+    { title: "Rasabali", description: "Sweet fried dough soaked in thickened milk.", img: "asset/images/Rasabali.jpeg" }
+  ]
+};
+
+
+    // Function to display foods of the selected state
+    function showStateFoods(state) {
+      const foods = stateFoods[state] || [];
+      const container = document.getElementById("state-foods");
+      container.innerHTML = ""; // Clear previous content
+
+      if (foods.length > 0) {
+        foods.forEach(food => {
+          const foodCard = `
+            <div class="col-md-6 mb-4">
+              <div class="card image-hover">
+                <img src="${food.img}" class="card-img-top" alt="${food.title}">
+                <div class="card-body">
+                  <h5 class="card-title">${food.title}</h5>
+                  <p class="card-text">${food.description}</p>
+                </div>
+              </div>
+            </div>
+          `;
+          container.innerHTML += foodCard;
+        });
+      } else {
+        container.innerHTML = '<div class="col-12"><h4 class="text-center">No foods available for this state.</h4></div>';
+      }
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+    <div class="container my-5">
+        <!-- Section Title -->
+        <h2 class="mb-4 text-center">Top Foods from Indian States</h2>
+      
+        <!-- Row 1 - Hyderabad (Biryani) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="asset/images/Hyderabadi Biryani.jpg" class="img-fluid rounded" alt="Hyderabadi Biryani">
+              <div class="card-body">
+                <h5 class="card-title">Hyderabadi Biryani</h5>
+                <p class="card-text">Aromatic rice dish made with spices, basmati rice, and tender meat, representing the rich flavors of Hyderabad.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Telangana</li>
+              <li><span>Main Ingredients:</span> Basmati rice, mutton or chicken, spices</li>
+              <li><span>Popularity:</span> National</li>
+              <li><span>Best Place to Try:</span> Hyderabad</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 2 - Punjab (Sarson da Saag & Makki di Roti) -->
+        <div class="row mb-4">
+          <div class="col-md-6 order-md-2">
+            <div class="card image-hover">
+              <img src="asset/images/makka sarso.jpg" class="img-fluid rounded" alt="Sarson da Saag & Makki di Roti">
+              <div class="card-body">
+                <h5 class="card-title">Sarson da Saag & Makki di Roti</h5>
+                <p class="card-text">Traditional Punjabi dish made with mustard greens and served with maize flour flatbread.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Punjab</li>
+              <li><span>Main Ingredients:</span> Mustard greens, maize flour</li>
+              <li><span>Popularity:</span> North India</li>
+              <li><span>Best Place to Try:</span> Amritsar</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 3 - Kashmir (Rogan Josh) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="asset/images/Rogan Josh.webp" class="img-fluid rounded" alt="Rogan Josh">
+              <div class="card-body">
+                <h5 class="card-title">Rogan Josh</h5>
+                <p class="card-text">A rich lamb curry with aromatic spices, representing Kashmiri cuisine at its best.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Jammu & Kashmir</li>
+              <li><span>Main Ingredients:</span> Lamb, Kashmiri red chilies</li>
+              <li><span>Popularity:</span> North India</li>
+              <li><span>Best Place to Try:</span> Srinagar</li>
+            </ul>
+          </div>
+       </div>
+       </div>
+       
+
+  <footer>
+    <div class="footer-container">
+        <div class="site-map">
+            <h3>Site Map:</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Destinations</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Join Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-linkedin"></i></a>
+                <a href="#"><i class="fa fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="contact-us">
+            <h3>Contact Us</h3>
+            <form>
+                <div class="form-row">
+                    <input type="text" placeholder="First name">
+                    <input type="text" placeholder="Last name">
+                </div>
+                <input type="email" placeholder="Email *" required>
+                <textarea placeholder="Write a message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            <a href="#">Click here to read our privacy policy and how we manage cookies</a>
+        </p>
+    </div>
+</footer>  
+</body>
+</html>

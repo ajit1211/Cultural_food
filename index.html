@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Culinary Tourism</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Reset */
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background-color: #356e5a;
+    color: white;
+}
+
+.top-bar {
+    background-color: #356e5a;
+    padding: 10px 20px;
+    text-align: right;
+}
+
+.top-bar .search-bar {
+    margin-right: 70px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    height: 40px;
+    width: 270px;
+}
+
+.navbar {
+    margin-top: -50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    transition: all 0.2s ease; /* Ensures smooth transition for all changes */
+
+}
+
+
+.navbar .menu a {
+    margin: 0 2px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    transition: all 0.2s ease; /* Ensures smooth transition for all changes */
+    font: bold;
+    font-weight: bold;
+}
+
+.navbar .menu a:hover {
+    color: #fff;
+    font-size: 20px;
+}
+
+
+.navbar .menu a:active {
+    color: #fff;
+    font-size: 20px; /* Adjust to the size you want */
+}
+
+.navbar .logo {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar .logo img {
+    height: 100px; /* Adjust logo size */
+    width: 600px;
+}
+
+.navbar .logo span {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.navbar nav ul {
+    margin-top: 50px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+
+/* Hero Section */
+.hero {
+    background-image: url('asset/images/banner1.avif'); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 400px;
+    color: white;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-content h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #1e3d34;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    color: #356e5a;
+    background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .top-bar .search-bar {
+        width: 180px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+}
+
+/* Diversity Section */
+.diversity {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+    color: #356e5a;
+}
+
+.diversity h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.diversity hr {
+    width: 50px;
+    height: 2px;
+    background-color: #356e5a;
+    border: none;
+    margin: 10px auto;
+}
+
+.diversity p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.diversity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 items per row */
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.diversity-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.diversity-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.diversity-item p {
+    font-size: 1em;
+    font-weight: normal;
+    color: #356e5a;
+}
+@media (max-width: 768px) {
+    .diversity-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 items per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .diversity-grid {
+        grid-template-columns: repeat(1, 1fr); /* 1 item per row on very small screens */
+    }
+}
+/* Footer */
+footer {
+    background-color: #356e5a;
+    color: white;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.site-map h3,
+.contact-us h3 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.site-map ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-map ul li {
+    margin-bottom: 10px;
+}
+
+.site-map ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.site-map ul li a:hover {
+    color: #aad4c1;
+}
+
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #aad4c1;
+}
+
+.contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-us .form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-us textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-us button {
+    padding: 12px 20px;
+    background-color: #aad4c1;
+    border: none;
+    border-radius: 5px;
+    color: #356e5a;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-us button:hover {
+    background-color: white;
+    color: #356e5a;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    color: #aad4c1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+    color: white;
+}
+.special-section {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+    gap: 20px; /* Adds space between image and text */
+}
+
+.image-container {
+    flex: 0 0 40%; /* Image container takes 35% of the width */
+}
+
+.image-container img {
+    width: 100%; /* Ensures the image scales to its container */
+    height: 650px;
+    display: block;
+}
+
+.text-content {
+    flex: 0 0 60%; /* Text content takes 65% of the width */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.text-content h2 {
+    font-size: 2em;
+    color: #356e5a;
+    margin-bottom: 10px;
+}
+
+.text-content p {
+    font-size: 1.1em;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Spacing between feature blocks */
+}
+
+.feature {
+    flex: 1 1 calc(50% - 20px); /* Two columns for the features */
+    margin-bottom: 20px;
+}
+
+.feature h3 {
+    font-size: 1.5em;
+    color: #356e5a;
+    margin-bottom: 5px;
+}
+
+.feature h4 {
+    font-size: 1.2em;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 0.9em;
+    color: #555;
+    line-height: 1.5;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Top bar with search -->
+        <div class="top-bar">
+            <input type="text" class="search-bar" placeholder="Search...">
+        </div>
+        <!-- Navigation bar -->
+        <div class="navbar">
+            <div class="logo">
+                <img src="asset/images/logo-removebg-preview.png" alt="Logo"> <!-- Replace with your logo image -->
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="class.html">Home</a></li>
+                    <li><a href="destination.html">Destinations</a></li>
+                    <li><a href="foodes.html">Food</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="joinnow.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Explore India through Its Flavors!!!</h1>
+                    <p>
+                        India's vibrant culture and diverse culinary traditions make it a true food lover’s paradise. 
+                        At Indian Culinary Tourism, we’re here to help you navigate this rich tapestry of flavours, 
+                        offering detailed insights into regional cuisines nationwide.
+                    </p>
+                    <a href="contact.html" class="cta-button">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="diversity">
+        <h2>A glimpse of Indian Diversity</h2>
+        <hr>
+        <p>Never ending flavours!</p>
+        <div class="diversity-grid">
+            <div class="diversity-item">
+                <img src="asset/images/maps.jpg" alt="Map Icon">
+                <p><strong>28 States</strong></p>
+            </div>
+            <div class="diversity-item">
+                <img src="asset/people.jpg" alt="Languages Icon">
+                <p><strong>700+ Languages</strong></p>
+            </div>
+            <div class="diversity-item">
+                <img src="asset/dish.jpg" alt="Cuisine Icon">
+                <p><strong>30+ Regional Cuisines</strong></p>
+            </div>
+            <div class="diversity-item">
+                <img src="asset/images/spoon.png" alt="Dishes Icon">
+                <p><strong>10k+ Unique Dishes</strong></p>
+            </div>
+            <div class="diversity-item">
+                <img src="asset/images/stool.png" alt="Street Food Icon">
+                <p><strong>Crazy Street Foods</strong></p>
+            </div>
+            <div class="diversity-item">
+                <img src="asset/images/dessert.png" alt="Desserts Icon">
+                <p><strong>Endless Desserts and Beverages</strong></p>
+            </div>
+        </div>
+    </section>
+    <section class="special-section">
+        <div class="image-container">
+            <img src="asset/images/food1.avif" alt="Delicious Sweets">
+        </div>
+        <div class="text-content">
+            <h2>What makes us special?</h2>
+            <p>Immersive Culinary Journeys Crafted for True Food Lovers</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>01</h3>
+                    <h4>Hygiene is our priority</h4>
+                    <p>
+                        Your well-being and positive experience is paramount. Every dining venue and food experience is carefully vetted to meet the highest hygiene standards, ensuring that you enjoy every bite with complete peace of mind.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>02</h3>
+                    <h4>Authentic Experiences</h4>
+                    <p>
+                        We offer exclusive access to hidden culinary gems, from street food stalls to family kitchens, for an authentic regional experience. Learn to cook traditional dishes with local chefs, so you can bring home not just memories, but also new skills and recipes.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>03</h3>
+                    <h4>Individually Tailored Itineraries</h4>
+                    <p>
+                        We design personalized itineraries that cater to your culinary preferences, whether you're a street food enthusiast, a fine dining connoisseur, or somewhere in between. Your journey is uniquely yours.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>04</h3>
+                    <h4>Culinary Souvenirs</h4>
+                    <p>
+                        Take the flavors of your journey home with thoughtfully selected culinary souvenirs. From spice kits and recipe books to local delicacies, these mementos ensure that the taste of your adventure lingers for a lifetime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="site-map">
+                <h3>Site Map:</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Join Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-us">
+                <h3>Contact Us</h3>
+                <form>
+                    <div class="form-row">
+                        <input type="text" placeholder="First name">
+                        <input type="text" placeholder="Last name">
+                    </div>
+                    <input type="email" placeholder="Email *" required>
+                    <textarea placeholder="Write a message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                <a href="#">Click here to read our privacy policy and how we manage cookies</a>
+            </p>
+        </div>
+    </footer>  
+</body>
+</html>

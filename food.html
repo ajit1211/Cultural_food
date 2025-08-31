@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Culinary Tourism</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #356e5a;
+    color: white;
+}
+
+.top-bar {
+    background-color: #356e5a;
+    padding: 10px 20px;
+    text-align: right;
+}
+
+.top-bar .search-bar {
+    margin-right: 70px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    height: 40px;
+    width: 270px;
+}
+
+.navbar {
+    margin-top: -50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar .logo img {
+    height: 100px; /* Adjust logo size */
+    width: 600px;
+}
+
+.navbar .logo span {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.navbar nav ul {
+    margin-top: 50px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 5px 10x;
+    transition: background-color 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    background-color: #1e3d34;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('asset/images/banner1.avif'); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 400px;
+    color: white;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-content h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #1e3d34;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    color: #356e5a;
+    background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .top-bar .search-bar {
+        width: 180px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+}
+/* Footer */
+footer {
+    background-color: #356e5a;
+    color: white;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.site-map h3,
+.contact-us h3 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.site-map ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-map ul li {
+    margin-bottom: 10px;
+}
+
+.site-map ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.site-map ul li a:hover {
+    color: #aad4c1;
+}
+
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #aad4c1;
+}
+
+.contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-us .form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-us textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-us button {
+    padding: 12px 20px;
+    background-color: #aad4c1;
+    border: none;
+    border-radius: 5px;
+    color: #356e5a;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-us button:hover {
+    background-color: white;
+    color: #356e5a;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    color: #aad4c1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+    color: white;
+}
+/* General Styling */
+h2 {
+    font-size: 3.0rem;
+    margin-bottom: 20px;
+    color: #1e3d34;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+h4{
+    font-size: 2rem;
+}
+ul li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+ul li span {
+    font-weight: bold;
+    color: #356e5a;
+}
+
+ul li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #356e5a;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* Card Styling */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Hover Effect for Images */
+.image-hover img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-hover:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Layout Styling */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.row:nth-child(even) {
+    flex-direction: row-reverse;
+    margin-left: 50px;
+}
+
+.col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-left: 30px;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-md-6 {
+        max-width: 100%;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Top bar with search -->
+        <div class="top-bar">
+            <input type="text" class="search-bar" placeholder="Search...">
+        </div>
+        <!-- Navigation bar -->
+        <div class="navbar">
+            <div class="logo">
+                <img src="asset/images/logo-removebg-preview.png" alt="Logo"> <!-- Replace with your logo image -->
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="class.html">Home</a></li>
+                    <li><a href="destination.html">Destinations</a></li>
+                    <li><a href="food.html">Food</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="joinnow.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <!-- Section Title -->
+        <h2 class="mb-4 text-center">Top Foods from Indian States</h2>
+      
+        <!-- Row 1 - Hyderabad (Biryani) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="asset/images/Hyderabadi Biryani.jpg" class="img-fluid rounded" alt="Hyderabadi Biryani">
+              <div class="card-body">
+                <h5 class="card-title">Hyderabadi Biryani</h5>
+                <p class="card-text">Aromatic rice dish made with spices, basmati rice, and tender meat, representing the rich flavors of Hyderabad.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Telangana</li>
+              <li><span>Main Ingredients:</span> Basmati rice, mutton or chicken, spices</li>
+              <li><span>Popularity:</span> National</li>
+              <li><span>Best Place to Try:</span> Hyderabad</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 2 - Punjab (Sarson da Saag & Makki di Roti) -->
+        <div class="row mb-4">
+          <div class="col-md-6 order-md-2">
+            <div class="card image-hover">
+              <img src="asset/images/makka sarso.jpg" class="img-fluid rounded" alt="Sarson da Saag & Makki di Roti">
+              <div class="card-body">
+                <h5 class="card-title">Sarson da Saag & Makki di Roti</h5>
+                <p class="card-text">Traditional Punjabi dish made with mustard greens and served with maize flour flatbread.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Punjab</li>
+              <li><span>Main Ingredients:</span> Mustard greens, maize flour</li>
+              <li><span>Popularity:</span> North India</li>
+              <li><span>Best Place to Try:</span> Amritsar</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 3 - Kashmir (Rogan Josh) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="asset/images/Rogan Josh.webp" class="img-fluid rounded" alt="Rogan Josh">
+              <div class="card-body">
+                <h5 class="card-title">Rogan Josh</h5>
+                <p class="card-text">A rich lamb curry with aromatic spices, representing Kashmiri cuisine at its best.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Jammu & Kashmir</li>
+              <li><span>Main Ingredients:</span> Lamb, Kashmiri red chilies</li>
+              <li><span>Popularity:</span> North India</li>
+              <li><span>Best Place to Try:</span> Srinagar</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 4 - Maharashtra (Pav Bhaji) -->
+        <div class="row mb-4">
+          <div class="col-md-6 order-md-2">
+            <div class="card image-hover">
+              <img src="https://via.placeholder.com/500x300" class="img-fluid rounded" alt="Pav Bhaji">
+              <div class="card-body">
+                <h5 class="card-title">Pav Bhaji</h5>
+                <p class="card-text">Spiced vegetable mash served with buttery pav, a Mumbai street food staple.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Maharashtra</li>
+              <li><span>Main Ingredients:</span> Vegetables, butter, pav bread</li>
+              <li><span>Popularity:</span> Western India</li>
+              <li><span>Best Place to Try:</span> Mumbai</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 5 - Gujarat (Dhokla) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="https://via.placeholder.com/500x300" class="img-fluid rounded" alt="Dhokla">
+              <div class="card-body">
+                <h5 class="card-title">Dhokla</h5>
+                <p class="card-text">A steamed snack made with fermented rice and chickpea batter, beloved in Gujarat.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Gujarat</li>
+              <li><span>Main Ingredients:</span> Rice, chickpea flour, yogurt</li>
+              <li><span>Popularity:</span> West India</li>
+              <li><span>Best Place to Try:</span> Ahmedabad</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 6 - Kerala (Kerala Fish Curry) -->
+        <div class="row mb-4">
+          <div class="col-md-6 order-md-2">
+            <div class="card image-hover">
+              <img src="https://via.placeholder.com/500x300" class="img-fluid rounded" alt="Kerala Fish Curry">
+              <div class="card-body">
+                <h5 class="card-title">Kerala Fish Curry</h5>
+                <p class="card-text">A tangy and spicy fish curry made with tamarind and coconut milk.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Kerala</li>
+              <li><span>Main Ingredients:</span> Fish, coconut milk, tamarind</li>
+              <li><span>Popularity:</span> South India</li>
+              <li><span>Best Place to Try:</span> Kochi</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 7 - Tamil Nadu (Idli Sambar) -->
+        <div class="row mb-4">
+          <div class="col-md-6">
+            <div class="card image-hover">
+              <img src="https://via.placeholder.com/500x300" class="img-fluid rounded" alt="Idli Sambar">
+              <div class="card-body">
+                <h5 class="card-title">Idli Sambar</h5>
+                <p class="card-text">Steamed rice cakes paired with lentil-based vegetable stew, a Tamil Nadu specialty.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Tamil Nadu</li>
+              <li><span>Main Ingredients:</span> Rice, lentils, tamarind</li>
+              <li><span>Popularity:</span> South India</li>
+              <li><span>Best Place to Try:</span> Chennai</li>
+            </ul>
+          </div>
+        </div>
+      
+        <!-- Row 8 - Rajasthan (Dal Baati Churma) -->
+        <div class="row mb-4">
+          <div class="col-md-6 order-md-2">
+            <div class="card image-hover">
+              <img src="https://via.placeholder.com/500x300" class="img-fluid rounded" alt="Dal Baati Churma">
+              <div class="card-body">
+                <h5 class="card-title">Dal Baati Churma</h5>
+                <p class="card-text">A wholesome dish featuring lentil curry, baked wheat balls, and sweet crumbles.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h4>Details</h4>
+            <ul>
+              <li><span>State:</span> Rajasthan</li>
+              <li><span>Main Ingredients:</span> Lentils, wheat, jaggery</li>
+              <li><span>Popularity:</span> Western India</li>
+              <li><span>Best Place to Try:</span> Jaipur</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      
+    <footer>
+        <div class="footer-container">
+            <div class="site-map">
+                <h3>Site Map:</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Join Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-us">
+                <h3>Contact Us</h3>
+                <form>
+                    <div class="form-row">
+                        <input type="text" placeholder="First name">
+                        <input type="text" placeholder="Last name">
+                    </div>
+                    <input type="email" placeholder="Email *" required>
+                    <textarea placeholder="Write a message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                <a href="#">Click here to read our privacy policy and how we manage cookies</a>
+            </p>
+        </div>
+    </footer>  
+</body>
+</html>
