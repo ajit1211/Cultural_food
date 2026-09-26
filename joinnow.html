@@ -4,348 +4,249 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Join Us | Indian Culinary Tourism</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #333;
-    }
-
-    /* Header */
-    header {
-      background-color: #356e5a;
-      color: white;
-    }
-
-    .top-bar {
-      padding: 10px 20px;
-      text-align: right;
-    }
-
-    .search-bar {
-      border-radius: 20px;
-      font-size: 14px;
-      height: 40px;
-      width: 270px;
-      margin-right: 70px;
-    }
-
-    .navbar-brand img {
-      height: 100px;
-      width: 600px;
-      object-fit: contain;
-    }
-
-    .navbar-nav .nav-link {
-      color: white !important;
-      font-size: 16px;
-      padding: 5px 10px;
-      transition: background-color 0.3s;
-    }
-
-    .navbar-nav .nav-link:hover {
-      background-color: #1e3d34;
-      border-radius: 5px;
-    }
-
-    /* Hero Section */
-    .hero {
-      background-image: url('asset/images/banner1.avif');
-      background-size: cover;
-      background-position: center;
-      height: 400px;
-      color: white;
-      position: relative;
-    }
-
-    .hero-overlay {
-      background-color: rgba(0, 0, 0, 0.5);
-      height: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .hero-content h1 {
-      font-size: 2em;
-      margin-bottom: 15px;
-    }
-
-    .hero-content p {
-      font-size: 1em;
-      margin-bottom: 15px;
-    }
-
-    .cta-button {
-      background-color: #1e3d34;
-      color: white;
-      padding: 10px 20px;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .cta-button:hover {
-      background-color: white;
-      color: #356e5a;
-    }
-
-    /* Join the Club Section */
-    .join-the-club {
-      padding: 40px 20px;
-      background-color: #fff;
-    }
-
-    .join-the-club h1 {
-      font-size: 2em;
-      color: #356e5a;
-    }
-
-    .join-the-club .subheading {
-      font-weight: bold;
-    }
-
-    .join-the-club ul li::before {
-      content: "•";
-      color: #356e5a;
-      font-weight: bold;
-      display: inline-block;
-      width: 20px;
-    }
-
-    .join-the-club .btn {
-      background-color: #356e5a;
-      color: white;
-      border-radius: 5px;
-    }
-
-    .join-the-club .btn:hover {
-      background-color: #2a5749;
-    }
-
-    /* Footer */
-    footer {
-      background-color: #356e5a;
-      color: white;
-      padding: 40px 20px;
-    }
-
-    .footer-container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .site-map h3, .contact-us h3 {
-      font-size: 30px;
-    }
-
-    .site-map ul li a {
-      color: white;
-      font-size: 16px;
-      text-decoration: none;
-    }
-
-    .site-map ul li a:hover {
-      color: #aad4c1;
-    }
-
-    .social-icons a {
-      color: white;
-      font-size: 20px;
-      margin-right: 15px;
-    }
-
-    .social-icons a:hover {
-      color: #aad4c1;
-    }
-
-    .contact-us .btn {
-      background-color: #aad4c1;
-      color: #356e5a;
-      font-weight: bold;
-      border-radius: 5px;
-    }
-
-    .contact-us .btn:hover {
-      background-color: white;
-    }
-
-    .footer-bottom a {
-      color: #aad4c1;
-      text-decoration: none;
-    }
-
-    .footer-bottom a:hover {
-      color: white;
-    }
-
-    /* Responsive */
-    @media (max-width: 992px) {
-      .navbar-brand img {
-        width: 300px;
-        height: auto;
-      }
-
-      .search-bar {
-        width: 200px;
-      }
-
-      .hero {
-        height: 300px;
-      }
-    }
-
-    @media (max-width: 576px) {
-      .hero {
-        height: 250px;
-      }
-
-      .hero-content h1 {
-        font-size: 1.5em;
-      }
-
-      .hero-content p {
-        font-size: 0.9em;
-      }
-
-      .search-bar {
-        width: 150px;
-        height: 35px;
-        font-size: 12px;
-      }
-
-      .site-map h3, .contact-us h3 {
-        font-size: 24px;
-      }
-    }
-  </style>
+  <meta name="description" content="Become a Local Food Ambassador — showcase your region's dishes, connect with travellers and earn for your insights.">
+  <meta name="theme-color" content="#356e5a">
+  <link rel="icon" href="asset/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="asset/css/style.css">
 </head>
 <body>
-  <header>
-    <div class="top-bar">
-      <input type="text" class="search-bar form-control d-inline-block" placeholder="Search...">
-    </div>
-    <nav class="navbar navbar-expand-lg">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">
-          <img src="asset/images/logo-removebg-preview.png" alt="Logo">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism" width="600" height="93">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteNav" aria-controls="siteNav" aria-label="Open menu">
+          <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
-            <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
-            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="joinnow.html">Join Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          </ul>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="siteNav" aria-labelledby="siteNavLabel">
+          <div class="offcanvas-header">
+            <span class="offcanvas-title fw-semibold" id="siteNavLabel">Menu</span>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+              <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
+              <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="header-search" role="search" action="foodes.html" method="get">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" name="q" class="form-control" placeholder="Search dishes…" aria-label="Search dishes">
+            </form>
+            <a href="joinnow.html" class="btn btn-brand btn-sm header-cta ms-lg-3">Join Us</a>
+          </div>
         </div>
       </div>
     </nav>
   </header>
 
-  <section class="hero">
-    <div class="hero-overlay">
-      <div class="hero-content">
-        <h1>Join Our Culinary Community</h1>
-        <p>Become a part of Indian Culinary Tourism and share your passion for food!</p>
-        <a href="#join-form" class="cta-button">Get Started</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="join-the-club">
-    <div class="content container">
-      <h1>Join the Club</h1>
-      <p class="subheading">Join us as a local food ambassador:</p>
-      <p>
-        Are you a tour guide, student, or a social media influencer who is passionate about the rich culinary heritage of your region? Join the Indian Culinary Tourism community as a Local Food Ambassador and share your expertise on local culinary trends with travelers from around the world. As a valued member of our community, you'll have the opportunity to:
-      </p>
-      <ul class="list-unstyled">
-        <li>Showcase your region's authentic dishes and culinary traditions.</li>
-        <li>Connect with fellow food enthusiasts and travelers across India.</li>
-        <li>Earn monetary benefits for your contributions and insights.</li>
-      </ul>
-      <p>
-        Join us in celebrating and promoting India's diverse flavors and make your mark as a local culinary expert!
-      </p>
-      <form id="join-form">
-        <div class="row mb-3">
-          <div class="col-md-6">
-            <input type="text" class="form-control" placeholder="First name" required>
-          </div>
-          <div class="col-md-6">
-            <input type="text" class="form-control" placeholder="Last name" required>
-          </div>
-        </div>
-        <div class="row mb-3">
-          <div class="col-md-6">
-            <input type="email" class="form-control" placeholder="Enter your email here *" required>
-          </div>
-          <div class="col-md-6">
-            <input type="tel" class="form-control" placeholder="Phone" required>
-          </div>
-        </div>
-        <div class="mb-3">
-          <textarea class="form-control" placeholder="Do you have a message for us?" rows="4"></textarea>
-        </div>
-        <button type="button" class="btn w-100">Sign Up</button>
-      </form>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-container d-flex flex-wrap justify-content-between gap-4">
-      <div class="site-map">
-        <h3>Site Map:</h3>
-        <ul class="list-unstyled">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Destinations</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Join Us</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-        <div class="social-icons d-flex gap-3 mt-3">
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero hero--sm" aria-label="Join us">
+      <div class="hero__bg" style="background-image: url('asset/images/banner1.avif');"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <nav class="breadcrumb-lite" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" style="font-size: .65rem;"></i><span>Join Us</span></nav>
+        <h1>Join Our <em>Culinary Community</em></h1>
+        <p>Become a Local Food Ambassador and share your region's flavours with travellers from around the world.</p>
+        <div class="hero__actions">
+          <a href="#join-form" class="btn btn-brand btn-lg"><i class="fa-solid fa-pen-to-square"></i>Get Started</a>
         </div>
       </div>
-      <div class="contact-us">
-        <h3>Contact Us</h3>
-        <form>
-          <div class="row mb-3">
-            <div class="col">
-              <input type="text" class="form-control" placeholder="First name">
-            </div>
-            <div class="col">
-              <input type="text" class="form-control" placeholder="Last name">
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="section section--cream" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Join the club</span>
+          <h2 id="benefits-title">Why Become an Ambassador?</h2>
+          <div class="divider"></div>
+          <p>Tour guide, student or food creator — if you're passionate about your region's culinary heritage, there's a place for you here.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal" data-delay="1">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-bullhorn"></i></div>
+              <h3>Showcase Your Region</h3>
+              <p>Put your region's authentic dishes and culinary traditions in front of a global audience of food travellers.</p>
             </div>
           </div>
-          <div class="mb-3">
-            <input type="email" class="form-control" placeholder="Email *" required>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="2">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-people-group"></i></div>
+              <h3>Connect &amp; Collaborate</h3>
+              <p>Meet fellow food enthusiasts, guides and travellers across India — and build a network around what you love.</p>
+            </div>
           </div>
-          <div class="mb-3">
-            <textarea class="form-control" placeholder="Write a message" rows="4"></textarea>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="3">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-coins"></i></div>
+              <h3>Earn for Your Insights</h3>
+              <p>Receive monetary benefits for the contributions, recommendations and local knowledge you share with our community.</p>
+            </div>
           </div>
-          <button type="button" class="btn w-100">Submit</button>
-        </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Form ===== -->
+    <section class="section section--white" id="join-form" aria-labelledby="form-title">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5 reveal reveal--left">
+            <div class="info-card info-card--green sticky-lg">
+              <span class="eyebrow" style="color: var(--saffron-light);">Local Food Ambassador</span>
+              <h3 class="mb-3">Who can join?</h3>
+              <ul class="icon-list mb-4">
+                <li><i class="fa-solid fa-person-walking"></i><span>Tour guides who know their city's food scene inside out</span></li>
+                <li><i class="fa-solid fa-graduation-cap"></i><span>Students of hospitality, culinary arts or culture</span></li>
+                <li><i class="fa-solid fa-camera"></i><span>Food creators and social-media storytellers</span></li>
+                <li><i class="fa-solid fa-heart"></i><span>Anyone deeply passionate about regional cuisine</span></li>
+              </ul>
+              <h4 class="mb-2" style="font-size: 1.1rem;">What happens next?</h4>
+              <p class="mb-0" style="color: rgba(255,255,255,.8);">We review every application personally and reply within 3–5 working days with next steps and a short intro call.</p>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal reveal--right">
+            <div class="form-card">
+              <h2 id="form-title">Apply to Join</h2>
+              <p class="form-note mb-4">Fields marked <span style="color: var(--saffron-dark);">*</span> are required.</p>
+              <form class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="firstName" class="form-label">First name <span style="color: var(--saffron-dark);">*</span></label>
+                    <input type="text" class="form-control" id="firstName" placeholder="Ajit" required>
+                    <div class="invalid-feedback">Please enter your first name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="lastName" class="form-label">Last name <span style="color: var(--saffron-dark);">*</span></label>
+                    <input type="text" class="form-control" id="lastName" placeholder="Pandey" required>
+                    <div class="invalid-feedback">Please enter your last name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email <span style="color: var(--saffron-dark);">*</span></label>
+                    <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone <span style="color: var(--saffron-dark);">*</span></label>
+                    <input type="tel" class="form-control" id="phone" placeholder="+91 98765 43210" pattern="[+0-9 ()-]{8,}" required>
+                    <div class="invalid-feedback">Please enter a valid phone number.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="role" class="form-label">I am a <span style="color: var(--saffron-dark);">*</span></label>
+                    <select class="form-select" id="role" required>
+                      <option value="" selected disabled>Choose one…</option>
+                      <option>Tour guide</option>
+                      <option>Student</option>
+                      <option>Food creator / influencer</option>
+                      <option>Home cook</option>
+                      <option>Other</option>
+                    </select>
+                    <div class="invalid-feedback">Please select an option.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="region" class="form-label">Your city / region <span style="color: var(--saffron-dark);">*</span></label>
+                    <input type="text" class="form-control" id="region" placeholder="e.g. Lucknow, Uttar Pradesh" required>
+                    <div class="invalid-feedback">Tell us where you're based.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Do you have a message for us?</label>
+                    <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your favourite local dish and why travellers should try it…"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="consent" required>
+                      <label class="form-check-label form-note" for="consent">I agree to be contacted about the ambassador programme.</label>
+                      <div class="invalid-feedback">Please confirm to continue.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-green btn-lg w-100"><i class="fa-solid fa-paper-plane"></i>Sign Up</button>
+                    <div class="form-success" role="status"><i class="fa-solid fa-circle-check"></i><span>Application received — we'll be in touch within 3–5 working days.</span></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand d-inline-block" href="index.html"><img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism"></a>
+          <p class="footer-text">Curated culinary journeys across India — from bustling street stalls to royal kitchens, one authentic bite at a time.</p>
+          <div class="social" aria-label="Social media">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="foodes.html">Food Explorer</a></li>
+            <li><a href="food.html">Quick Guide</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="joinnow.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <h3 class="footer-title">Stay in the loop</h3>
+          <p class="footer-text">Monthly picks of dishes, festivals and food trails — straight to your inbox.</p>
+          <form class="footer-form needs-validation" novalidate>
+            <div class="input-group">
+              <label for="footerEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="footerEmail" class="form-control" placeholder="Your email address" required>
+              <button class="btn btn-brand" type="submit">Subscribe</button>
+            </div>
+            <div class="form-success" role="status"><i class="fa-solid fa-circle-check"></i><span>Thanks! You're on the list.</span></div>
+          </form>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@indianculinarytourism.com">info@indianculinarytourism.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+911234567890">+91 123 456 7890</a></li>
+          </ul>
+        </div>
       </div>
     </div>
-    <div class="footer-bottom text-center mt-3">
-      <p><a href="#">Click here to read our privacy policy and how we manage cookies</a></p>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+        <span>© <span data-year>2026</span> Indian Culinary Tourism. All rights reserved.</span>
+        <span>Crafted with <i class="fa-solid fa-heart" style="color: var(--saffron);"></i> for food lovers</span>
+      </div>
     </div>
   </footer>
+  <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="asset/js/main.js"></script>
 </body>
 </html>

@@ -3,375 +3,236 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Indian Culinary Tourism</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #333;
-      overflow-x: hidden;
-    }
-
-    /* Header */
-    header {
-      background-color: #356e5a;
-      color: white;
-    }
-
-    .top-bar {
-      padding: 10px 20px;
-      text-align: right;
-    }
-
-    .search-bar {
-      border-radius: 20px;
-      font-size: 14px;
-      height: 40px;
-      width: 270px;
-      margin-right: 70px;
-    }
-
-    .navbar-brand img {
-      height: 100px;
-      width: 600px;
-      object-fit: contain;
-    }
-
-    .navbar-nav .nav-link {
-      color: white !important;
-      font-size: 15px;
-      font-weight: bold;
-      padding: 5px 10px;
-      transition: all 0.2s ease;
-    }
-
-    .navbar-nav .nav-link:hover {
-      font-size: 20px;
-    }
-
-    /* Hero Section */
-    .hero {
-      background-image: url('asset/images/banner1.avif');
-      background-size: cover;
-      background-position: center;
-      height: 400px;
-      color: white;
-      position: relative;
-    }
-
-    .hero-overlay {
-      background-color: rgba(0, 0, 0, 0.5);
-      height: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .hero-content h1 {
-      font-size: 2em;
-      margin-bottom: 15px;
-    }
-
-    .hero-content p {
-      font-size: 1em;
-      margin-bottom: 15px;
-    }
-
-    .cta-button {
-      background-color: #1e3d34;
-      color: white;
-      padding: 10px 20px;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .cta-button:hover {
-      background-color: white;
-      color: #356e5a;
-    }
-
-    /* Diversity Section */
-    .diversity {
-      padding: 50px 20px;
-      background-color: #f9f9f9;
-      color: #356e5a;
-    }
-
-    .diversity h2 {
-      font-size: 2em;
-    }
-
-    .diversity hr {
-      width: 50px;
-      height: 2px;
-      background-color: #356e5a;
-      border: none;
-      margin: 10px auto;
-    }
-
-    .diversity p {
-      font-size: 1.2em;
-    }
-
-    .diversity-item img {
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-    }
-
-    /* Special Section */
-    .special-section {
-      margin: 40px 0;
-    }
-
-    .image-container img {
-      width: 100%;
-      height: 650px;
-      object-fit: cover;
-    }
-
-    .text-content h2 {
-      font-size: 2em;
-      color: #356e5a;
-    }
-
-    /* About Us Section */
-    .about-us {
-      text-align: center;
-    }
-
-    .about-us h1 {
-      font-size: 2em;
-      color: #356e5a;
-    }
-
-    .about-us .image-section {
-      background-image: url('asset/images/banner3.avif');
-      background-size: cover;
-      background-position: center;
-      height: 400px;
-    }
-
-    /* Footer */
-    footer {
-      background-color: #356e5a;
-      color: white;
-      padding: 40px 20px;
-    }
-
-    .footer-container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .site-map h3, .contact-us h3 {
-      font-size: 30px;
-    }
-
-    .site-map ul li a {
-      color: white;
-      font-size: 16px;
-      text-decoration: none;
-    }
-
-    .site-map ul li a:hover {
-      color: #aad4c1;
-    }
-
-    .social-icons a {
-      color: white;
-      font-size: 20px;
-      margin-right: 15px;
-    }
-
-    .social-icons a:hover {
-      color: #aad4c1;
-    }
-
-    .contact-us .btn {
-      background-color: #aad4c1;
-      color: #356e5a;
-      font-weight: bold;
-      border-radius: 5px;
-    }
-
-    .contact-us .btn:hover {
-      background-color: white;
-    }
-
-    .footer-bottom a {
-      color: #aad4c1;
-      text-decoration: none;
-    }
-
-    .footer-bottom a:hover {
-      color: white;
-    }
-
-    /* Responsive */
-    @media (max-width: 1200px) {
-      .navbar-brand img {
-        width: 400px;
-        height: auto;
-      }
-    }
-
-    @media (max-width: 992px) {
-      .search-bar {
-        width: 200px;
-        margin-right: 0;
-      }
-
-      .special-section {
-        flex-direction: column;
-      }
-
-      .image-container img {
-        height: auto;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .navbar-brand img {
-        width: 250px;
-        height: auto;
-      }
-
-      .hero {
-        height: 300px;
-      }
-
-      .hero-content h1, .about-us h1 {
-        font-size: 1.5em;
-      }
-
-      .diversity-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 576px) {
-      .hero {
-        height: 250px;
-      }
-
-      .hero-content h1 {
-        font-size: 1.2em;
-      }
-
-      .hero-content p {
-        font-size: 0.9em;
-      }
-
-      .diversity-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .site-map h3, .contact-us h3 {
-        font-size: 22px;
-      }
-    }
-  </style>
+  <title>About Us | Indian Culinary Tourism</title>
+  <meta name="description" content="Our story, mission and values — promoting culinary tourism in India and connecting travellers with authentic regional food.">
+  <meta name="theme-color" content="#356e5a">
+  <link rel="icon" href="asset/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="asset/css/style.css">
 </head>
 <body>
-  <header>
-    <div class="top-bar">
-      <input type="text" class="search-bar form-control d-inline-block" placeholder="Search...">
-    </div>
-    <nav class="navbar navbar-expand-lg">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">
-          <img src="asset/images/logo-removebg-preview.png" alt="Logo">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism" width="600" height="93">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteNav" aria-controls="siteNav" aria-label="Open menu">
+          <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
-            <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
-            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="joinnow.html">Join Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          </ul>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="siteNav" aria-labelledby="siteNavLabel">
+          <div class="offcanvas-header">
+            <span class="offcanvas-title fw-semibold" id="siteNavLabel">Menu</span>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+              <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
+              <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="header-search" role="search" action="foodes.html" method="get">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" name="q" class="form-control" placeholder="Search dishes…" aria-label="Search dishes">
+            </form>
+            <a href="joinnow.html" class="btn btn-brand btn-sm header-cta ms-lg-3">Join Us</a>
+          </div>
         </div>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="about-us">
-      <div class="content container">
-        <h1>About Us</h1>
-        <p>Discover India with Flavours</p>
-        <p>
-          At Indian Culinary Tourism, we are passionate about promoting culinary tourism in India and showcasing the country's rich gastronomic heritage to the world. Our vision is to make India the world’s favorite culinary destination, where travelers can experience the diverse flavors and traditions that make Indian cuisine truly unique.
-        </p>
-        <p>
-          Founded out of our deep love for food and appreciation for the incredible diversity of Indian culinary traditions, Indian Culinary Tourism aims to connect travelers with authentic food experiences across the country. Whether it’s exploring the bustling markets of Delhi, sampling street food in Mumbai, or indulging in traditional thalis in Rajasthan, we believe that food has the power to create unforgettable memories and forge meaningful connections with local communities.
-        </p>
-        <p>
-          Through our website, we strive to provide travelers with a wealth of information on authentic foods from every region of India, enabling them to plan immersive culinary tours tailored to their preferences. By supporting local communities, promoting sustainable food practices, and celebrating India’s culinary heritage, we hope to inspire a new generation of food explorers and cultural ambassadors.
-        </p>
-        <p>
-          Join us on a culinary journey like no other and discover the flavors of India, one bite at a time.
-        </p>
+    <!-- ===== Hero ===== -->
+    <section class="hero hero--sm" aria-label="About us">
+      <div class="hero__bg" style="background-image: url('asset/images/banner2.avif');"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <nav class="breadcrumb-lite" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" style="font-size: .65rem;"></i><span>About Us</span></nav>
+        <h1>Discover India <em>With Flavours</em></h1>
+        <p>We are food lovers on a mission to make India the world's favourite culinary destination.</p>
       </div>
-      <div class="image-section"></div>
+    </section>
+
+    <!-- ===== Story ===== -->
+    <section class="section section--white" aria-labelledby="story-title">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 order-lg-2 reveal reveal--right">
+            <div class="collage">
+              <div class="collage__main">
+                <img src="asset/images/Sadya.jpg" alt="Kerala sadya feast on a banana leaf" loading="lazy">
+              </div>
+              <div class="collage__sub">
+                <img src="asset/images/pannertikka.jpg" alt="Paneer tikka skewers" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-lg-1 reveal reveal--left">
+            <div class="section-head section-head--left mb-4">
+              <span class="eyebrow">Our story</span>
+              <h2 id="story-title">Born From a Love of Food</h2>
+              <div class="divider"></div>
+            </div>
+            <p>
+              At Indian Culinary Tourism, we are passionate about promoting culinary tourism in India and showcasing the country's rich gastronomic heritage to the world. Our vision is to make India the world's favourite culinary destination — where travellers experience the diverse flavours and traditions that make Indian cuisine truly unique.
+            </p>
+            <p class="text-muted-2">
+              Founded out of a deep love for food and appreciation for the incredible diversity of Indian culinary traditions, we connect travellers with authentic food experiences across the country. Whether it's exploring the bustling markets of Delhi, sampling street food in Mumbai, or indulging in traditional thalis in Rajasthan — food has the power to create unforgettable memories and meaningful connections with local communities.
+            </p>
+            <p class="text-muted-2">
+              Through our website we provide a wealth of information on authentic foods from every region of India, so travellers can plan immersive culinary tours tailored to their preferences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Mission / vision / values ===== -->
+    <section class="section section--mint" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What drives us</span>
+          <h2 id="values-title">Mission, Vision &amp; Values</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal" data-delay="1">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h3>Our Mission</h3>
+              <p>Connect travellers with authentic food experiences while supporting the local communities that keep these traditions alive.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="2">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-eye"></i></div>
+              <h3>Our Vision</h3>
+              <p>Make India the world's favourite culinary destination — one region, one kitchen, one unforgettable meal at a time.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="3">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-seedling"></i></div>
+              <h3>Our Values</h3>
+              <p>Authenticity, hygiene, sustainability and respect — for the food, the people who cook it, and the travellers who taste it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Spice band ===== -->
+    <section class="band" style="background-image: url('asset/images/banner3.avif');" aria-label="Quote">
+      <div class="container reveal">
+        <blockquote>"Join us on a culinary journey like no other and discover the flavours of India, one bite at a time."</blockquote>
+        <cite>Our promise</cite>
+      </div>
+    </section>
+
+    <!-- ===== What we do ===== -->
+    <section class="section section--white" aria-labelledby="do-title">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 reveal reveal--left">
+            <div class="split-frame">
+              <div class="split-img split-img--wide">
+                <img src="asset/images/pavbhaji.jpg" alt="Pav bhaji with buttered buns and onions" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal">
+            <div class="section-head section-head--left mb-4">
+              <span class="eyebrow">What we do</span>
+              <h2 id="do-title">A New Generation of Food Explorers</h2>
+              <div class="divider"></div>
+            </div>
+            <p class="text-muted-2">By supporting local communities, promoting sustainable food practices and celebrating India's culinary heritage, we hope to inspire a new generation of food explorers and cultural ambassadors.</p>
+            <ul class="icon-list mb-4">
+              <li><i class="fa-solid fa-map-location-dot"></i><span><strong>Regional guides</strong> — dish-by-dish explorers for 15+ states and growing.</span></li>
+              <li><i class="fa-solid fa-route"></i><span><strong>Tailored tours</strong> — day trips, multi-day trails and royal experiences.</span></li>
+              <li><i class="fa-solid fa-people-group"></i><span><strong>Local ambassadors</strong> — guides, students and creators who know their region's food best.</span></li>
+            </ul>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="foodes.html" class="btn btn-green">Explore Dishes</a>
+              <a href="joinnow.html" class="btn btn-outline-green">Become an Ambassador</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div class="footer-container d-flex flex-wrap justify-content-between gap-4">
-      <div class="site-map">
-        <h3>Site Map:</h3>
-        <ul class="list-unstyled">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Destinations</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Join Us</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-        <div class="social-icons d-flex gap-3 mt-3">
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand d-inline-block" href="index.html"><img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism"></a>
+          <p class="footer-text">Curated culinary journeys across India — from bustling street stalls to royal kitchens, one authentic bite at a time.</p>
+          <div class="social" aria-label="Social media">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="foodes.html">Food Explorer</a></li>
+            <li><a href="food.html">Quick Guide</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="joinnow.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <h3 class="footer-title">Stay in the loop</h3>
+          <p class="footer-text">Monthly picks of dishes, festivals and food trails — straight to your inbox.</p>
+          <form class="footer-form needs-validation" novalidate>
+            <div class="input-group">
+              <label for="footerEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="footerEmail" class="form-control" placeholder="Your email address" required>
+              <button class="btn btn-brand" type="submit">Subscribe</button>
+            </div>
+            <div class="form-success" role="status"><i class="fa-solid fa-circle-check"></i><span>Thanks! You're on the list.</span></div>
+          </form>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@indianculinarytourism.com">info@indianculinarytourism.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+911234567890">+91 123 456 7890</a></li>
+          </ul>
         </div>
       </div>
-      <div class="contact-us">
-        <h3>Contact Us</h3>
-        <form>
-          <div class="row mb-3">
-            <div class="col">
-              <input type="text" class="form-control" placeholder="First name">
-            </div>
-            <div class="col">
-              <input type="text" class="form-control" placeholder="Last name">
-            </div>
-          </div>
-          <div class="mb-3">
-            <input type="email" class="form-control" placeholder="Email *" required>
-          </div>
-          <div class="mb-3">
-            <textarea class="form-control" placeholder="Write a message" rows="4"></textarea>
-          </div>
-          <button type="button" class="btn w-100">Submit</button>
-        </form>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+        <span>© <span data-year>2026</span> Indian Culinary Tourism. All rights reserved.</span>
+        <span>Crafted with <i class="fa-solid fa-heart" style="color: var(--saffron);"></i> for food lovers</span>
       </div>
     </div>
-    <div class="footer-bottom text-center mt-3">
-      <p><a href="#">Click here to read our privacy policy and how we manage cookies</a></p>
-    </div>
   </footer>
+  <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="asset/js/main.js"></script>
 </body>
 </html>

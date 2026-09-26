@@ -3,355 +3,264 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Indian Culinary Tourism</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #333;
-    }
-
-    /* Header */
-    header {
-      background-color: #356e5a;
-      color: white;
-    }
-
-    .top-bar {
-      padding: 10px 20px;
-      text-align: right;
-    }
-
-    .search-bar {
-      border-radius: 20px;
-      font-size: 14px;
-      height: 40px;
-      width: 270px;
-      margin-right: 70px;
-    }
-
-    .navbar-brand img {
-      height: 100px;
-      width: 600px;
-      object-fit: contain;
-    }
-
-    .navbar-nav .nav-link {
-      color: white !important;
-      font-size: 16px;
-      padding: 5px 10px;
-      transition: background-color 0.3s;
-    }
-
-    .navbar-nav .nav-link:hover {
-      background-color: #1e3d34;
-      border-radius: 5px;
-    }
-
-    /* Hero Section */
-    .hero {
-      background-image: url('asset/images/banner1.avif');
-      background-size: cover;
-      background-position: center;
-      height: 400px;
-      color: white;
-      position: relative;
-    }
-
-    .hero-overlay {
-      background-color: rgba(0, 0, 0, 0.5);
-      height: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .hero-content h1 {
-      font-size: 2em;
-      margin-bottom: 15px;
-    }
-
-    .hero-content p {
-      font-size: 1em;
-      margin-bottom: 15px;
-    }
-
-    .cta-button {
-      background-color: #1e3d34;
-      color: white;
-      padding: 10px 20px;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .cta-button:hover {
-      background-color: white;
-      color: #356e5a;
-    }
-
-    /* Tours Section */
-    .tours-section {
-      background-image: url('asset/images/banner2.avif');
-      background-size: cover;
-      background-position: center;
-      padding: 40px 20px;
-      color: white;
-    }
-
-    .tour-card {
-      background-color: rgba(0, 0, 0, 0.6);
-      border-radius: 8px;
-      padding: 20px;
-      text-align: center;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    }
-
-    .tour-number {
-      background-color: #356e5a;
-      color: white;
-      font-size: 1.5em;
-      width: 50px;
-      height: 50px;
-      line-height: 50px;
-      border-radius: 50%;
-      font-weight: bold;
-      margin: 0 auto 15px;
-    }
-
-    .tours-section .btn {
-      background-color: white;
-      color: #356e5a;
-      border-radius: 4px;
-      font-size: 0.9em;
-    }
-
-    .tours-section .btn:hover {
-      background-color: #356e5a;
-      color: white;
-    }
-
-    .Gateway {
-      text-align: center;
-      font-size: 25px;
-      color: #356e5a;
-      margin-top: 20px;
-    }
-
-    /* Footer */
-    footer {
-      background-color: #356e5a;
-      color: white;
-      padding: 40px 20px;
-    }
-
-    .footer-container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .site-map h3, .contact-us h3 {
-      font-size: 30px;
-    }
-
-    .site-map ul li a {
-      color: white;
-      font-size: 16px;
-      text-decoration: none;
-    }
-
-    .site-map ul li a:hover {
-      color: #aad4c1;
-    }
-
-    .social-icons a {
-      color: white;
-      font-size: 20px;
-      margin-right: 15px;
-    }
-
-    .social-icons a:hover {
-      color: #aad4c1;
-    }
-
-    .contact-us .btn {
-      background-color: #aad4c1;
-      color: #356e5a;
-      font-weight: bold;
-      border-radius: 5px;
-    }
-
-    .contact-us .btn:hover {
-      background-color: white;
-    }
-
-    .footer-bottom a {
-      color: #aad4c1;
-      text-decoration: none;
-    }
-
-    .footer-bottom a:hover {
-      color: white;
-    }
-
-    /* Responsive */
-    @media (max-width: 992px) {
-      .navbar-brand img {
-        width: 300px;
-        height: auto;
-      }
-
-      .search-bar {
-        width: 200px;
-      }
-
-      .hero {
-        height: 300px;
-      }
-    }
-
-    @media (max-width: 576px) {
-      .hero {
-        height: 250px;
-      }
-
-      .hero-content h1 {
-        font-size: 1.5em;
-      }
-
-      .hero-content p {
-        font-size: 0.9em;
-      }
-
-      .search-bar {
-        width: 150px;
-        height: 35px;
-        font-size: 12px;
-      }
-
-      .site-map h3, .contact-us h3 {
-        font-size: 24px;
-      }
-    }
-  </style>
+  <title>Destinations | Indian Culinary Tourism</title>
+  <meta name="description" content="Free day-tour itineraries, tailored multi-day food trips and royal culinary experiences across India.">
+  <meta name="theme-color" content="#356e5a">
+  <link rel="icon" href="asset/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="asset/css/style.css">
 </head>
 <body>
-  <header>
-    <div class="top-bar">
-      <input type="text" class="search-bar form-control d-inline-block" placeholder="Search...">
-    </div>
-    <nav class="navbar navbar-expand-lg">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">
-          <img src="asset/images/logo-removebg-preview.png" alt="Logo">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism" width="600" height="93">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteNav" aria-controls="siteNav" aria-label="Open menu">
+          <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
-            <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
-            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="joinnow.html">Join Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          </ul>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="siteNav" aria-labelledby="siteNavLabel">
+          <div class="offcanvas-header">
+            <span class="offcanvas-title fw-semibold" id="siteNavLabel">Menu</span>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+              <li class="nav-item"><a class="nav-link" href="foodes.html">Food</a></li>
+              <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="header-search" role="search" action="foodes.html" method="get">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" name="q" class="form-control" placeholder="Search dishes…" aria-label="Search dishes">
+            </form>
+            <a href="joinnow.html" class="btn btn-brand btn-sm header-cta ms-lg-3">Join Us</a>
+          </div>
         </div>
       </div>
     </nav>
   </header>
 
-  <div class="Gateway">
-    <h1>Gateway to your Indian Experience</h1>
-  </div>
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero hero--sm" aria-label="Destinations">
+      <div class="hero__bg" style="background-image: url('asset/images/banner2.avif');"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <nav class="breadcrumb-lite" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" style="font-size: .65rem;"></i><span>Destinations</span></nav>
+        <h1>Gateway to Your <em>Indian Experience</em></h1>
+        <p>Three ways to travel — pick the pace that suits you, and let the flavours lead.</p>
+      </div>
+    </section>
 
-  <section class="tours-section">
+    <!-- ===== Tour types ===== -->
+    <section class="section section--cream" aria-labelledby="tours-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Our experiences</span>
+          <h2 id="tours-title">Choose Your Journey</h2>
+          <div class="divider"></div>
+          <p>From a free day in one city to a royal feast across palaces — every itinerary is built around food.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal" data-delay="1">
+            <div class="tour-card">
+              <span class="tour-card__num">01</span>
+              <div class="tour-card__icon"><i class="fa-solid fa-map"></i></div>
+              <h3>Free Day Tour Itineraries</h3>
+              <p>Explore popular Indian cities with our free day-tour itineraries, designed to showcase local culture and cuisine. Discover iconic landmarks, hidden gems, and authentic dishes — from street food to traditional plates.</p>
+              <a href="joinnow.html" class="btn btn-outline-green btn-sm">More Info <i class="fa-solid fa-arrow-right ms-2 me-0"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="2">
+            <div class="tour-card">
+              <span class="tour-card__num">02</span>
+              <div class="tour-card__icon"><i class="fa-solid fa-route"></i></div>
+              <h3>Tailored Multi-day Trips</h3>
+              <p>Curated multi-day journeys across states and regions. Each trip blends cultural immersion with culinary delights — iconic sights by day, local specialities by night. Built around your palate and pace.</p>
+              <a href="contact.html" class="btn btn-outline-green btn-sm">Plan a Trip <i class="fa-solid fa-arrow-right ms-2 me-0"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="3">
+            <div class="tour-card">
+              <span class="tour-card__num">03</span>
+              <div class="tour-card__icon"><i class="fa-solid fa-crown"></i></div>
+              <h3>The Royal Experience</h3>
+              <p>Live like royalty and feast like a king. Discover India's opulent heritage while indulging in exquisite royal cuisine and staying in majestic palaces — the ultimate blend of comfort, luxury and flavour.</p>
+              <a href="contact.html" class="btn btn-outline-green btn-sm">Contact Us <i class="fa-solid fa-arrow-right ms-2 me-0"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section section--white" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Simple process</span>
+          <h2 id="how-title">How It Works</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 reveal" data-delay="1">
+            <div class="step">
+              <div class="step__num"><i class="fa-solid fa-comments"></i><span>1</span></div>
+              <h4>Tell us your taste</h4>
+              <p>Share your dates, cities and what you love — spicy, sweet, vegetarian, street or fine dining.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal" data-delay="2">
+            <div class="step">
+              <div class="step__num"><i class="fa-solid fa-pen-ruler"></i><span>2</span></div>
+              <h4>We craft the itinerary</h4>
+              <p>Our local experts design a day-by-day plan with vetted venues, cooking sessions and market walks.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal" data-delay="3">
+            <div class="step">
+              <div class="step__num"><i class="fa-solid fa-plane-departure"></i><span>3</span></div>
+              <h4>Travel &amp; taste</h4>
+              <p>Arrive, eat well, and go home with recipes, spice kits and stories worth retelling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Popular trails ===== -->
+    <section class="section section--mint" aria-labelledby="trails-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Traveller favourites</span>
+          <h2 id="trails-title">Popular Food Trails</h2>
+          <div class="divider"></div>
+          <p>A few of the routes our guests keep coming back for.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal" data-delay="1">
+            <a href="foodes.html#explorer" class="image-card image-card--wide">
+              <img src="asset/images/dalbati.jpg" alt="Rajasthani dal baati churma" loading="lazy">
+              <div class="image-card__body">
+                <h3>Rajasthan Royal Thali</h3>
+                <p>Jaipur · Jodhpur · Udaipur — 5 days</p>
+                <span class="link-arrow">See dishes <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="2">
+            <a href="foodes.html#explorer" class="image-card image-card--wide">
+              <img src="asset/images/Sadya.jpg" alt="Kerala sadya served on banana leaf" loading="lazy">
+              <div class="image-card__body">
+                <h3>Kerala Backwater Sadya</h3>
+                <p>Kochi · Alleppey · Thekkady — 4 days</p>
+                <span class="link-arrow">See dishes <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal" data-delay="3">
+            <a href="foodes.html#explorer" class="image-card image-card--wide">
+              <img src="asset/images/Hyderabadi Biryani.jpg" alt="Hyderabadi biryani" loading="lazy">
+              <div class="image-card__body">
+                <h3>Hyderabad Nizami Trail</h3>
+                <p>Old City · Charminar · Secunderabad — 3 days</p>
+                <span class="link-arrow">See dishes <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="cta-band reveal reveal--scale">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2>Have a destination in mind?</h2>
+              <p>Tell us the city and the craving — we'll build the trail around it.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="contact.html" class="btn btn-brand btn-lg">Start Planning</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="tour-card">
-            <div class="tour-number">1</div>
-            <h3>Free Day Tour Itineraries</h3>
-            <p>
-              Explore popular Indian cities with our free day tour itineraries, designed to showcase local culture and cuisine. Discover iconic landmarks, hidden gems, and savor authentic culinary delights—from street food to traditional dishes. Perfect for travelers seeking an immersive taste of India’s rich heritage and vibrant flavors. Start your journey today!
-            </p>
-            <a href="joinnow.html" class="btn">More Info</a>
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand d-inline-block" href="index.html"><img src="asset/images/logo-removebg-preview.png" alt="Indian Culinary Tourism"></a>
+          <p class="footer-text">Curated culinary journeys across India — from bustling street stalls to royal kitchens, one authentic bite at a time.</p>
+          <div class="social" aria-label="Social media">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
-        <div class="col-md-4">
-          <div class="tour-card">
-            <div class="tour-number">2</div>
-            <h3>Tailored Multi-day Trips</h3>
-            <p>
-              Experience India like never before with our curated multi-day trips, exploring different states and regions. Each journey blends cultural immersion with culinary delights, from iconic sights to local specialties. Perfect for travelers seeking a deeper connection with India’s diverse landscapes, traditions, and flavors. Contact us to plan your personalized travel itinerary.
-            </p>
-            <a href="contact.html" class="btn">Contact Us</a>
-          </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="foodes.html">Food Explorer</a></li>
+            <li><a href="food.html">Quick Guide</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+          </ul>
         </div>
-        <div class="col-md-4">
-          <div class="tour-card">
-            <div class="tour-number">3</div>
-            <h3>The Royal Experience</h3>
-            <p>
-              Live like royalty and feast like a king on our exclusive luxury tours. Discover India’s opulent heritage while indulging in exquisite royal cuisine and staying in majestic palaces. Experience the ultimate blend of comfort, luxury, and rich flavors as you explore India in unparalleled style. Your royal adventure awaits! Contact us to plan your personalized travel itinerary.
-            </p>
-            <a href="contact.html" class="btn">Contact Us</a>
-          </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="joinnow.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <h3 class="footer-title">Stay in the loop</h3>
+          <p class="footer-text">Monthly picks of dishes, festivals and food trails — straight to your inbox.</p>
+          <form class="footer-form needs-validation" novalidate>
+            <div class="input-group">
+              <label for="footerEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="footerEmail" class="form-control" placeholder="Your email address" required>
+              <button class="btn btn-brand" type="submit">Subscribe</button>
+            </div>
+            <div class="form-success" role="status"><i class="fa-solid fa-circle-check"></i><span>Thanks! You're on the list.</span></div>
+          </form>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@indianculinarytourism.com">info@indianculinarytourism.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+911234567890">+91 123 456 7890</a></li>
+          </ul>
         </div>
       </div>
     </div>
-  </section>
-
-  <footer>
-    <div class="footer-container d-flex flex-wrap justify-content-between gap-4">
-      <div class="site-map">
-        <h3>Site Map:</h3>
-        <ul class="list-unstyled">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Destinations</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Join Us</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-        <div class="social-icons d-flex gap-3 mt-3">
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-        </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+        <span>© <span data-year>2026</span> Indian Culinary Tourism. All rights reserved.</span>
+        <span>Crafted with <i class="fa-solid fa-heart" style="color: var(--saffron);"></i> for food lovers</span>
       </div>
-      <div class="contact-us">
-        <h3>Contact Us</h3>
-        <form>
-          <div class="row mb-3">
-            <div class="col">
-              <input type="text" class="form-control" placeholder="First name">
-            </div>
-            <div class="col">
-              <input type="text" class="form-control" placeholder="Last name">
-            </div>
-          </div>
-          <div class="mb-3">
-            <input type="email" class="form-control" placeholder="Email *" required>
-          </div>
-          <div class="mb-3">
-            <textarea class="form-control" placeholder="Write a message" rows="4"></textarea>
-          </div>
-          <button type="button" class="btn w-100">Submit</button>
-        </form>
-      </div>
-    </div>
-    <div class="footer-bottom text-center mt-3">
-      <p><a href="#">Click here to read our privacy policy and how we manage cookies</a></p>
     </div>
   </footer>
+  <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="asset/js/main.js"></script>
 </body>
 </html>
